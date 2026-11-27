@@ -1,0 +1,4 @@
+# Chiavi API (la skill watch legge anche ./.env)
+.env
+.env.*
+__pycache__/
